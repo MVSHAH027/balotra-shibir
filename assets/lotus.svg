@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5B95C"/>
+      <stop offset="50%" stop-color="#C38A2B"/>
+      <stop offset="100%" stop-color="#8C3626"/>
+    </linearGradient>
+    <linearGradient id="petal" x1="60" y1="16" x2="60" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7E3B0"/>
+      <stop offset="55%" stop-color="#D99B38"/>
+      <stop offset="100%" stop-color="#8C3626"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" stroke="url(#gold)" stroke-width="2" opacity="0.55"/>
+  <circle cx="60" cy="60" r="50" stroke="url(#gold)" stroke-width="0.9" stroke-dasharray="3 4" opacity="0.5"/>
+  <!-- Outer lotus petals -->
+  <path d="M60 15 C68 34, 72 52, 60 72 C48 52, 52 34, 60 15Z" fill="url(#petal)" opacity="0.92"/>
+  <path d="M60 72 C62 50, 74 34, 92 27 C86 48, 76 64, 60 72Z" fill="url(#petal)" opacity="0.78"/>
+  <path d="M60 72 C58 50, 46 34, 28 27 C34 48, 44 64, 60 72Z" fill="url(#petal)" opacity="0.78"/>
+  <path d="M60 74 C72 58, 90 50, 104 53 C92 69, 76 77, 60 74Z" fill="url(#petal)" opacity="0.65"/>
+  <path d="M60 74 C48 58, 30 50, 16 53 C28 69, 44 77, 60 74Z" fill="url(#petal)" opacity="0.65"/>
+  <!-- Lower base petals -->
+  <path d="M30 82 Q60 70 90 82 Q60 95 30 82Z" fill="url(#gold)" opacity="0.88"/>
+  <path d="M40 90 Q60 82 80 90 Q60 100 40 90Z" fill="#8C3626" opacity="0.75"/>
+  <!-- Inner flame / bindu representing pure soul awareness -->
+  <circle cx="60" cy="52" r="9" fill="#FFF8E8" stroke="#C38A2B" stroke-width="1.5"/>
+  <circle cx="60" cy="52" r="4" fill="#8C3626"/>
+  <!-- Crescent subtle nod to Siddhashila -->
+  <path d="M38 23 Q60 12 82 23 Q60 18 38 23Z" fill="#C38A2B" opacity="0.75"/>
+</svg>

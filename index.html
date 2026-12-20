@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="gu" data-theme="light" data-font="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#8C3626" />
+  <title>જીવન એક સિદ્ધશિલા - આધ્યાત્મિક સાધના | પરમ પૂજ્ય પંન્યાસ શ્રી યશરત્ન વિજયજી મહારાજ સાહેબ : બાલોતરા (Balotra), રાજસ્થાન શિબિર</title>
+  <meta name="description" content="જીવન એક સિદ્ધશિલા - આધ્યાત્મિક સાધના • બાલોતરા (Balotra), રાજસ્થાન આધ્યાત્મિક શિબિર — 4 દિવસ, 12 સત્રો, 24 વિડીયો અને ઓડિયો પોડકાસ્ટ, આધ્યાત્મિક બોધ અને ગુજરાતી, हिन्दी, English ક્વિઝ." />
+  <link rel="icon" type="image/svg+xml" href="assets/lotus.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-mandala ambient-mandala-tr" aria-hidden="true"></div>
+  <div class="ambient-mandala ambient-mandala-bl" aria-hidden="true"></div>
+
+  <!-- Top Reverent Header -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <button class="brand" id="brandHomeBtn" type="button" aria-label="Home">
+        <img src="assets/lotus.svg" alt="" class="brand-lotus" />
+        <div class="brand-text">
+          <h1 class="brand-app-title" id="brandAppTitle">જીવન એક સિદ્ધશિલા - આધ્યાત્મિક સાધના</h1>
+          <div class="brand-title" id="brandTitle">પરમ પૂજ્ય પંન્યાસ શ્રી યશરત્ન વિજયજી મહારાજ સાહેબ : બાલોતરા (Balotra), રાજસ્થાન શિબિર</div>
+        </div>
+      </button>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language Selector">
+          <button type="button" class="lang-btn active" data-lang="gu">ગુજરાતી</button>
+          <button type="button" class="lang-btn" data-lang="hi">हिन्दी</button>
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+        </div>
+
+        <div class="utility-btns">
+          <div class="font-controls" role="group" aria-label="Font size">
+            <button type="button" class="icon-btn font-btn" data-font-action="dec" title="Smaller text">A-</button>
+            <button type="button" class="icon-btn font-btn" data-font-action="inc" title="Larger text">A+</button>
+          </div>
+          <button type="button" class="icon-btn" id="themeToggle" title="Toggle Evening Mode" aria-label="Toggle theme">
+            <span id="themeIcon">☾</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Desktop Primary Navigation -->
+    <nav class="desktop-nav" id="desktopNav" aria-label="Primary Navigation">
+      <div class="nav-inner">
+        <button type="button" class="nav-tab active" data-view="shibir">
+          <span class="nav-icon">🪷</span><span data-i18n="navShibir">શિબિર</span>
+        </button>
+        <button type="button" class="nav-tab" data-view="library">
+          <span class="nav-icon">📚</span><span data-i18n="navLibrary">બધા ૨૪ વિડીયો</span>
+        </button>
+        <button type="button" class="nav-tab" data-view="learnings">
+          <span class="nav-icon">✨</span><span data-i18n="navLearnings">આધ્યાત્મિક બોધ</span>
+        </button>
+        <button type="button" class="nav-tab" data-view="quiz">
+          <span class="nav-icon">🧭</span><span data-i18n="navQuiz">ક્વિઝ & પ્રગતિ</span>
+        </button>
+        <div class="nav-progress-pill" id="navProgressPill" title="Completed lectures">
+          <span class="dot"></span>
+          <span id="headerProgressText">0 / 24</span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content Region -->
+  <main class="app-main" id="appMain">
+    <!-- Loading placeholder -->
+    <div class="loading-sanctuary" id="loadingView">
+      <img src="assets/lotus.svg" alt="" class="loading-lotus" />
+      <p style="font-weight:700;color:var(--primary);margin-bottom:4px;">જીવન એક સિદ્ધશિલા - આધ્યાત્મિક સાધના</p>
+      <p style="margin:0;font-size:0.9rem;">લોડ થઈ રહ્યું છે... • लोड हो रहा है... • Loading...</p>
+    </div>
+
+    <!-- View 1: Shibir 4-Day × 3-Session Journey -->
+    <section class="view-section" id="view-shibir" hidden></section>
+
+    <!-- View 2: All 24 Videos Browser & Quick Selector -->
+    <section class="view-section" id="view-library" hidden></section>
+
+    <!-- View 3: Spiritual Learnings Vault -->
+    <section class="view-section" id="view-learnings" hidden></section>
+
+    <!-- View 4: Quiz Arena & Progress Dashboard -->
+    <section class="view-section" id="view-quiz" hidden></section>
+
+    <!-- View 5: Selected Video Player + Learnings + Quiz + Notes -->
+    <section class="view-section" id="view-detail" hidden></section>
+  </main>
+
+  <!-- Reverent Footer -->
+  <footer class="site-footer">
+    <div class="footer-ornament" aria-hidden="true">❖ 🪷 ❖</div>
+    <div class="footer-inner">
+      <p class="footer-app-title" id="footerAppTitle">જીવન એક સિદ્ધશિલા - આધ્યાત્મિક સાધના</p>
+      <p class="footer-credit" id="footerCredit">
+        Manish Shah : Vadodara :
+        <a href="tel:+919429926447" class="footer-phone">94299 26447</a>
+      </p>
+      <div class="footer-links">
+        <a href="https://www.youtube.com/playlist?list=PLdqFD7_cLPp0" target="_blank" rel="noopener noreferrer" data-i18n="footerVideoPlaylist">🎬 ૧૦ મિનિટ વિડીયો પ્લેલિસ્ટ</a>
+        <span class="sep">•</span>
+        <a href="https://www.youtube.com/playlist?list=PLJo-pGZCEztI" target="_blank" rel="noopener noreferrer" data-i18n="footerPodcastPlaylist">🎧 ૨૦ મિનિટ પોડકાસ્ટ પ્લેલિસ્ટ</a>
+        <span class="sep">•</span>
+        <a href="https://wa.me/919429926447" target="_blank" rel="noopener noreferrer" data-i18n="footerWhatsApp">WhatsApp સંપર્ક</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+    <button type="button" class="mobile-tab active" data-view="shibir">
+      <span class="m-icon">🪷</span>
+      <span class="m-label" data-i18n="navShibirShort">શિબિર</span>
+    </button>
+    <button type="button" class="mobile-tab" data-view="library">
+      <span class="m-icon">📚</span>
+      <span class="m-label" data-i18n="navLibraryShort">૨૪ વિડીયો</span>
+    </button>
+    <button type="button" class="mobile-tab" data-view="learnings">
+      <span class="m-icon">✨</span>
+      <span class="m-label" data-i18n="navLearningsShort">બોધ</span>
+    </button>
+    <button type="button" class="mobile-tab" data-view="quiz">
+      <span class="m-icon">🧭</span>
+      <span class="m-label" data-i18n="navQuizShort">ક્વિઝ</span>
+    </button>
+  </nav>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts (works both on GitHub Pages AND directly via file://) -->
+  <script src="data/ui-strings.js"></script>
+  <script src="data/content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
